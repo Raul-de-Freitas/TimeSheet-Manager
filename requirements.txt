@@ -1,0 +1,6 @@
+# requirements.txt
+customtkinter
+pandas
+openpyxl
+Pillow
+pystray
